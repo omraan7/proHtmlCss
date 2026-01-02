@@ -1,0 +1,171 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+body {
+  font-family: Avenir;
+}
+
+section {
+  width: 100%;
+  height: 100vh;
+}
+
+.text {
+  position: absolute;
+  top: 94px;
+  left: 64px;
+  width: 577px;
+  height: 104px;
+  opacity: 1;
+  z-index: 333;
+}
+
+.imgs77 h1 {
+  font-family: Times;
+  font-weight: 400;
+  font-size: 112px;
+  line-height: 108px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: rgba(37, 37, 37, 1);
+}
+
+.text p {
+  font-family: Avenir;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+.btn {
+  margin-top: 20px;
+  color: white;
+  padding: 10px 30px;
+  background: rgba(37, 37, 37, 1);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.imgs77 p{
+  position: relative;
+  margin-bottom: 30px;
+  top: 20px;
+  left: 52px;
+  width: 400px;
+  font-family: Times;
+font-weight: 400;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+
+}
+.imgs77 {
+  position: absolute;
+text-align: center;
+  width: 509px;
+  height: 711px;
+  top: 250px;
+  left: 564px;
+  z-index: 66677;
+}
+.imgs7 {
+  position: absolute;
+
+  top: 388px;
+  left: 754px;
+  width: 809px;
+  height: 711px;
+  top: 111px;
+  left: 460px;
+}
+.imgs6 {
+  position: absolute;
+  width: 412;
+  height: 528;
+
+  top: 432px;
+  left: 64px;
+}
+
+.imgs5 {
+  position: absolute;
+  width: 255px;
+  height: 320px;
+
+  top: 237px;
+  left: 311px;
+  border-width: 1.74px;
+  z-index: 888;
+}
+
+.imgs4 {
+  position: absolute;
+  width: 412px;
+  height: 528px;
+
+  top: 64px;
+
+  left: 1148px;
+}
+
+.imgs3 {
+  position: absolute;
+  width: 179px;
+  height: 176px;
+
+  top: 220px;
+  left: 83.88px;
+}
+
+.imgs2 {
+  position: absolute;
+  width: 191px;
+  height: 242px;
+
+  top: 535px;
+  left: 1081px;
+  z-index: 444;
+  border-width: 1.74px;
+}
+
+.imgs1 {
+  position: absolute;
+  width: 174px;
+  height: 173px;
+
+  top: 647px;
+
+  left: 1318px;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+}
+
+.tb {
+  width: 500px;
+  position: absolute;
+  bottom: 20px;
+  right: 50px;
+}
+.tb p,
+.text p {
+  font-family: Times;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  max-width: 400px;
+  color: rgba(37, 37, 37, 0.8);
+}
+.tb img {
+  position: absolute;
+  left: -64px;
+  top: 14px;
+  width: 50px;
+  height: 50px;
+}

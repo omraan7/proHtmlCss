@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", serif;
+}
+
+body {
+  background: #fff;
+}
+
+.hero {
+  position: relative;
+  width: 1200px;
+  height: 700px;
+  margin: 0 auto;
+  padding-top: 80px;
+}
+
+.content {
+  position: absolute;
+  left: 0;
+  top: 140px;
+  width: 610px;
+}
+
+.content img {
+  position: absolute;
+  top: -120px;
+}
+.content h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.content p {
+  font-size: 24px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 14px 32px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.primary {
+  background: rgba(255, 222, 129, 1);
+  color: #000000;
+  border: none;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #aaa;
+}
+
+.features {
+  position: absolute;
+  background: rgba(73, 52, 47, 1);
+  left: 0;
+  bottom: -10px;
+  width: 620px;
+  height: 120px;
+  border-radius: 16px;
+  color: white;
+}
+
+.feature {
+  position: absolute;
+  top: 20px;
+  width: 120px;
+  padding-left: 10px;
+  font-size: 20px;
+
+}
+
+.feature:nth-child(1) {
+  left: 77px;
+  margin-top: 10px;
+}
+.feature:nth-child(2) {
+  left: 248px;
+  margin-top: 10px;
+
+}
+.feature:nth-child(3) {
+  left: 414px;
+  margin-top: 10px;
+
+}
+
+
+.image-box {
+  position: absolute;
+  right: 0;
+  top: 80px;
+  width: 420px;
+  height: 520px;
+  border-radius: 40px;
+  z-index: 999900;
+}
+
+.image-box img {
+  position: absolute;
+}
+.image-box img:nth-child(1) {
+  width: 473px;
+  height: 552px;
+  top: 107.82px;
+  left: 47.65px;
+  
+}
+.image-box img:nth-child(2) {
+  width: 477px;
+  height: 572px;
+  top: 20px;
+  left: -81px;
+
+  
+}
+.image-box img:nth-child(3) {
+  z-index: 0;
+  width: 283px;
+  bottom: 43px;
+  left: 7px;
+}
+.image-box img:nth-child(4) {
+  width: 178px;
+  left: 200px;
+  top: 28px;
+
+}
+.image-box img:nth-child(5) {
+  width: 118px;
+  left: 381px;
+  top: 250px;
+
+}
+.image-box img:nth-child(6) {
+  width: 163px;
+  left: 415px;
+  top: 652px;
+
+}
+.badge {
+  position: absolute;
+  border-radius: 10px;
+}
+
+.badge.top {
+  width: 193px;
+  height: 193px;
+  top: -63.33px;
+  left: -162px;
+  
+}
+
+.badge.bottom {
+
+  
+  width: 476px;
+  height: 605px;
+  top: 224px;
+  left: -64px;
+  z-index: 333333322;
+
+}

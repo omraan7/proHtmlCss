@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  font-family: Georgia, serif;
+}
+
+body {
+  margin: 0;
+  background: #eee;
+}
+
+ .fashion {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  background: #fafafa;
+}
+
+ .wave {
+  position: absolute;
+  width: 241px;
+}
+
+.wave-1 {
+  top: 35px;
+  left: 180px;
+}
+
+.wave-2 {
+  top: 35px;
+  right: 214px;
+}
+
+.text-box {
+  text-align: center;
+  position: absolute;
+  top: 35px;
+  left: 40%;
+  width: 320px;
+}
+
+.text-box h1 {
+  margin: 0;
+  font-family: Times New Roman;
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 55px;
+  text-align: center;
+}
+
+.underline {
+  width: 100%;
+  height: 3px;
+  background: #111;
+  margin: 14px 0;
+}
+
+.text-box p {
+  font-size: 20px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.text-box button {
+  margin-top: 10px;
+  padding: 10px 28px;
+  border: none;
+  background: #111;
+  color: #fff;
+  border-radius: 25px;
+}
+.img-bot {
+  position: absolute;
+  bottom: 40px;
+  left: 15.5%;
+  width: 68%;
+  height: 54%;
+}
+
+.side-text {
+  position: absolute;
+  right: 19%;
+  bottom: 32px;
+  font-family: Times New Roman;
+  font-weight: 400;
+  font-style: Italic;
+  font-size: 32px;
+  line-height: 48px;
+}
+
+.side-text2 {
+  position: absolute;
+  left: 16%;
+  bottom: 38%;
+  font-family: Times New Roman;
+  font-weight: 400;
+  font-style: Italic;
+  font-size: 26px;
+  line-height: 48px;
+}

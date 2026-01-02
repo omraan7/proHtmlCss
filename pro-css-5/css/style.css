@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+section {
+  position: relative;
+  width: 80%;
+  margin: auto;
+  height: 100vh;
+}
+.content {
+  padding: 20px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: Avenir;
+  font-weight: 800;
+  font-style: Heavy;
+  font-size: 58px;
+  line-height: 80px;
+  letter-spacing: 0%;
+}
+.content1 {
+  padding: 20px;
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 500px;
+}
+.content1 p,
+.imgg p,
+.imgg1 p {
+  font-family: Avenir;
+  font-weight: 400;
+  width: 426px;
+
+  line-height: 130%;
+  padding: 20px 0px 0px 0px;
+
+  font-size: 24px;
+}
+.content1 button {
+  margin-top: 20px;
+  background: rgba(37, 37, 37, 1);
+  padding: 15px;
+  border: none;
+  border-radius: 20px;
+  color: white;
+}
+span {
+  font-size: 24px;
+  color: rgba(37, 37, 37, 0.55);
+}
+.imgg {
+  padding: 20px;
+  position: absolute;
+  bottom: 0;
+  left: 483px;
+}
+
+.imgg1 {
+  padding: 20px;
+
+  position: absolute;
+  bottom: 0;
+  left: 70%;
+}

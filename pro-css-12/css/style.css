@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins;
+}
+body {
+  font-family: Avenir;
+}
+
+section {
+  width: 100%;
+  height: 100vh;
+}
+
+.text {
+  position: absolute;
+  top: 64px;
+  left: 64px;
+  width: 577px;
+  height: 104px;
+  opacity: 1;
+  z-index: 333;
+}
+
+.text h1 {
+  font-family: Avenir;
+  font-weight: 800;
+  font-size: 72px;
+  line-height: 100px;
+  letter-spacing: 0%;
+}
+
+.text p {
+  font-family: Avenir;
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+.btn {
+  margin-top: 20px;
+  color: white;
+  padding: 10px 30px;
+  background: rgba(37, 37, 37, 1);
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+.imgs7 {
+  position: absolute;
+  width: 248px;
+  height: 248px;
+
+  top: 388px;
+  left: 754px;
+}
+
+.imgs6 {
+  position: absolute;
+  width: 133px;
+  height: 283px;
+
+  top: 674px;
+  left: 226px;
+}
+
+.imgs5 {
+  position: absolute;
+  width: 355px;
+  height: 126px;
+  top: 91px;
+  left: 694px;
+}
+
+.imgs4 {
+  position: absolute;
+  width: 316px;
+  height: 436px;
+
+  top: 67px;
+  left: 1248px;
+  border-radius: 24px;
+}
+
+.imgs3 {
+  position: absolute;
+  width: 316px;
+  height: 436px;
+
+  top: 282px;
+  left: 880px;
+  border-radius: 24px;
+}
+
+.imgs2 {
+  position: absolute;
+  width: 316px;
+  height: 436px;
+
+  top: 524px;
+  left: 516px;
+  border-radius: 24px;
+}
+
+.imgs1 {
+  position: absolute;
+  width: 257px;
+  height: 257px;
+
+  top: 541px;
+  left: 1318px;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+}
+
+.tb{
+  width: 500px;
+  position: absolute;
+  bottom: 20px;
+  right: 50px;
+}
+.tb p{
+  font-family: Avenir;
+font-weight: 400;
+font-size: 22px;
+line-height: 130%;
+letter-spacing: 0%;
+
+}
+.tb img{
+  position: absolute;
+  left: -64px;
+  top: 14px;
+  width: 50px;
+  height: 50px;
+
+}
